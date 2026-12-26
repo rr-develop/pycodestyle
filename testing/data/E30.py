@@ -203,3 +203,64 @@ def f():
 @hi
 def g():
     pass
+#: E303:5:5
+def bad():
+    _ = None
+
+
+    # arbitrary comment
+
+    def inner():
+        pass
+#: E303:5:5
+def bad():
+    _ = None
+
+
+    # arbitrary comment
+    def inner():
+        pass
+#: E303:6:5
+def good():
+    _ = None
+    # arbitrary comment
+
+
+    def inner():
+        pass
+#:
+def good():
+    _ = None
+
+    # arbitrary comment
+    def inner():
+        pass
+#:
+def good():
+    _ = None
+
+    # arbitrary comment
+
+    def inner():
+        pass
+#: E303:6:5
+class A:
+    def f(self):
+        pass
+
+
+    # c
+    def g(self):
+        pass
+#:
+class A:
+    x = 1
+
+    # c
+    def g(self):
+        pass
+#: E301:3:5
+class A:
+    x = 1
+    def g(self):
+        pass
